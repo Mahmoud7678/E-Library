@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا</title>
+    <style>
+        body {
+            font-family: "Tahoma", sans-serif;
+            background: linear-gradient(135deg, #74b9ff, #a29bfe);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: #2d3436;
+        }
+
+        h1 {
+            margin-top: 20px;
+            font-size: 2.2em;
+            color: #2d3436;
+        }
+
+        h3 {
+            margin: 10px 0;
+            color: #636e72;
+        }
+
+        h2 {
+            margin-top: 30px;
+            color: #2d3436;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px auto;
+            width: fit-content;
+        }
+
+        li {
+            background: #dfe6e9;
+            padding: 12px 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            font-size: 1.1em;
+            transition: transform 0.2s;
+        }
+
+        li:hover {
+            transform: scale(1.05);
+            background: #b2bec3;
+        }
+
+        a {
+            text-decoration: none;
+            color: #0984e3;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #d63031;
+        }
+
+        footer {
+            margin-top: 40px;
+            background: #2d3436;
+            color: #dfe6e9;
+            padding: 15px 0;
+        }
+
+        /* زر الرجوع */
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: #00cec9;
+            color: white;
+            padding: 12px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #0984e3;
+        }
+    </style>
+</head>
+<body>
+    <h1>📩 اتصل بنا</h1>
+    <h3>يسعدنا تواصلكم معانا لأي اقتراحات او استفسارات</h3>
+
+    <h2>معلومات الاتصال</h2>
+    <ul>
+        <li>📧 البريد الإلكتروني: 
+            <a href="mailto:engmo1200@gmail.com">engmo1200@gmail.com</a>
+        </li>
+        <li>📞 رقم الهاتف: <span id="phone">01145139238</span> 
+            <button onclick="copyPhone()" style="margin-left:10px;">📋 نسخ</button>
+        </li>
+    </ul>
+
+    <a href="index.html" class="back-btn">⬅ الرجوع للصفحة الرئيسية</a>
+
+    <footer>
+        <p>&copy; 2025 مكتبة الكتب أونلاين</p>
+    </footer>
+
+    <script>
+        // نسخ رقم الهاتف بزر
+        function copyPhone() {
+            const phone = document.getElementById("phone").innerText;
+            navigator.clipboard.writeText(phone).then(() => {
+                alert("تم نسخ رقم الهاتف: " + phone);
+            });
+        }
+    </script>
+</body>
+</html>

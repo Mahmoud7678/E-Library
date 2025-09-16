@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📘 قسم تطوير الذات</title>
+  <style>
+    body {
+      font-family: "Tahoma", Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      color: #333;
+    }
+
+    h1 {
+      background: #9b59b6;
+      color: white;
+      padding: 20px;
+      margin: 0;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    h3 {
+      margin: 20px 0;
+      color: #555;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+
+    ul li {
+      margin: 12px 0;
+    }
+
+    ul li a {
+      text-decoration: none;
+      padding: 12px 25px;
+      background: #fff;
+      border: 2px solid #9b59b6;
+      color: #9b59b6;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    ul li a:hover {
+      background: #9b59b6;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    p a {
+      display: inline-block;
+      margin-top: 25px;
+      text-decoration: none;
+      background: #e67e22;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    p a:hover {
+      background: #d35400;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      background: #333;
+      color: white;
+      padding: 12px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>📘 قسم تطوير الذات</h1>
+  <h3>في هذه الصفحة ستجد أفضل كتب التنمية البشرية وتطوير الذات</h3>
+
+  <ul>
+    <li><a href="The_Facebook_Effect.pdf" target="_blank" download class="download">📥 The Facebook Effect</a></li>
+    <li><a href="Passion_Summary.pdf" target="_blank" download class="download">📥 خلاصة الشغف</a></li>
+    <li><a href="Rich_Dad_Poor_Dad.pdf" target="_blank" download class="download">📥 الأب الغني والأب الفقير</a></li>
+    <li><a href="Al_Majaryat.pdf" target="_blank" download class="download">📥 الماجريات</a></li>
+    <li><a href="Men_Mars_Women_Venus.pdf" target="_blank" download class="download">📥 الرجال من المريخ والنساء من الزهرة</a></li>
+    <li><a href="Atomic_Habits.pdf" target="_blank" download class="download">📥 العادات الذرية</a></li>
+    <li><a href="7_Habits.pdf" target="_blank" download class="download">📥 العادات السبع</a></li>
+    <li><a href="Journey_Doubt_Faith.pdf" target="_blank" download class="download">📥 رحلتي من الشك إلى الإيمان</a></li>
+    <li><a href="4_Hours_Workweek.pdf" target="_blank" download class="download">📥 4 ساعات عمل أسبوعياً</a></li>
+    <li><a href="Secret_Alone.pdf" target="_blank" download class="download">📥 سرك وحدك</a></li>
+  </ul>
+
+  <p><a href="index.html">⬅ الرجوع للصفحة الرئيسية</a></p>
+
+  <footer>
+    <p>&copy; 2025 مكتبة الكتب أونلاين</p>
+  </footer>
+
+  <script>
+    // تنبيه عند التحميل
+    const downloadLinks = document.querySelectorAll(".download");
+    downloadLinks.forEach(link => {
+      link.addEventListener("click", function() {
+        alert("📥 جاري تحميل الكتاب: " + this.textContent.trim());
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قسم الروايات</title>
+  <style>
+    body {
+      font-family: "Tahoma", Arial, sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      color: #333;
+    }
+
+    h1 {
+      background: #4a90e2;
+      color: white;
+      padding: 20px;
+      margin: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    h4 {
+      margin: 15px 0;
+      color: #555;
+    }
+
+    h3 {
+      margin-top: 30px;
+      color: #222;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 12px 0;
+    }
+
+    ul li a {
+      text-decoration: none;
+      padding: 12px 25px;
+      background: #fff;
+      border: 2px solid #4a90e2;
+      color: #4a90e2;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    ul li a:hover {
+      background: #4a90e2;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    p a {
+      display: inline-block;
+      margin-top: 25px;
+      text-decoration: none;
+      background: #e67e22;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    p a:hover {
+      background: #d35400;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      background: #333;
+      color: white;
+      padding: 12px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>📚 قسم الروايات</h1>
+  <h4>قسم الروايات الخيالية</h4>    
+
+  <h3>📖 كتاب 30 يوم رسائل غامضة</h3>
+  <ul>
+    <li><a href="30days-part1.pdf" target="_blank" download class="download">📥 تحميل الجزء الأول</a></li>
+    <li><a href="30days-part2.pdf" target="_blank" download class="download">📥 تحميل الجزء الثاني</a></li>
+  </ul>
+
+  <p><a href="index.html">⬅ الرجوع للصفحة الرئيسية</a></p>
+
+  <footer>
+    <p>&copy; 2025 مكتبة الكتب أونلاين</p>
+  </footer>
+
+  <script>
+    // إضافة تنبيه عند الضغط على زر التحميل
+    const downloadLinks = document.querySelectorAll(".download");
+    downloadLinks.forEach(link => {
+      link.addEventListener("click", function() {
+        alert("📥 جاري تحميل الكتاب: " + this.textContent.trim());
+      });
+    });
+  </script>
+</body>
+</html>
+
